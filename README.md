@@ -8,20 +8,20 @@
 
 The dashboard also runs without a server: download the ZIP, extract it, and open **docs/index.html**. No patient records are bundled or displayed.
 
-![Kaplan–Meier survival in 228 adults and adjusted meal-calorie hazard ratios under four missing-data approaches](docs/findings.png)
+![Kaplan-Meier survival in 228 adults and adjusted meal-calorie hazard ratios under four missing-data approaches](docs/findings.png)
 
 ## What the analysis found
 
-* **Who was followed?** In 228 records, 165 deaths were recorded and 63 people were right-censored. Median survival was **310 days**. Median potential follow-up, estimated by reversing deaths and censoring in the Kaplan–Meier estimator, was **588 days**. These describe different things.
-* **What was known at a year?** Estimated survival at day 365 was **40.9%** (pointwise 95% CI **33.9–47.8%**); 65 people remained at risk immediately before that day. Dividing those still observed at one year by the starting cohort would not answer the same question.
+* **Who was followed?** In 228 records, 165 deaths were recorded and 63 people were right-censored. Median survival was **310 days**. Median potential follow-up, estimated by reversing deaths and censoring in the Kaplan-Meier estimator, was **588 days**. These describe different things.
+* **What was known at a year?** Estimated survival at day 365 was **40.9%** (pointwise 95% CI **33.9-47.8%**); 65 people remained at risk immediately before that day. Dividing those still observed at one year by the starting cohort would not answer the same question.
 * **Who did complete-case analysis leave out?** One record lacked a physician ECOG score and was excluded from all regression models, but retained for the full-cohort survival curve. Of the remaining 227, **47 had missing meal calories**. The complete-case model used 180 participants and 133 deaths; imputation used 227 participants and 164 deaths. Outcomes were never imputed.
 
 | Approach | Records | Deaths | Adjusted hazard ratio per 250 additional meal kcal (95% CI) |
 |---|---:|---:|---:|
-| Complete-case Cox model | 180 | 133 | 0.984 (0.880–1.101) |
-| Multiple imputation, conditional MAR | 227 | 164 | 0.989 (0.888–1.103) |
-| Missing calories 20% lower than imputed | 227 | 164 | 0.993 (0.892–1.105) |
-| Missing calories 20% higher than imputed | 227 | 164 | 0.988 (0.889–1.097) |
+| Complete-case Cox model | 180 | 133 | 0.984 (0.880-1.101) |
+| Multiple imputation, conditional MAR | 227 | 164 | 0.989 (0.888-1.103) |
+| Missing calories 20% lower than imputed | 227 | 164 | 0.993 (0.892-1.105) |
+| Missing calories 20% higher than imputed | 227 | 164 | 0.988 (0.889-1.097) |
 
 The estimate changed little across these **specific** assumptions. All four intervals are compatible with both lower and higher hazard. This is neither an equivalence test nor evidence about whether a person should change their diet. Missing at random (MAR) is an assumption conditional on the imputation variables, not something the data can prove.
 
