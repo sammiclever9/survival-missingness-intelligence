@@ -1,5 +1,7 @@
 # Follow-up Lens · Survival & Missingness Intelligence
 
+**Explore online:** [Intelligence Hub](https://sammiclever9.github.io/studios/survival-missingness-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/survival-missingness-intelligence/studio.html)
+
 **When a baseline measurement is missing, how much does dropping the record change a survival analysis?** This independent biostatistics project follows 228 adults in the historical North Central Cancer Treatment Group (NCCTG) advanced lung cancer cohort. Its focus is the effect of analytic choices on **who is represented and how uncertain the estimate remains**. It is not a treatment comparison, a clinical prediction system, or an employer-sponsored study.
 
 [Intelligence Hub source](docs/index.html) · [Launch Studio source](docs/studio.html) · [Download the repository](https://github.com/sammiclever9/survival-missingness-intelligence/archive/HEAD.zip)
