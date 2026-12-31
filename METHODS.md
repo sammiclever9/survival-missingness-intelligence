@@ -35,3 +35,7 @@ The case series is historical and selected. Differences between institutions, di
 * [White and Royston (2009), imputing missing covariates for the Cox model](https://pmc.ncbi.nlm.nih.gov/articles/PMC2998703/).
 * [Morris, White and Royston (2014), predictive mean matching and donor choices](https://pmc.ncbi.nlm.nih.gov/articles/PMC4051964/).
 * [Rubin (1987), Multiple Imputation for Nonresponse in Surveys](https://doi.org/10.1002/9780470316696).
+
+## V1.1 extension
+
+The [sensitivity study](SENSITIVITY.md) holds this cohort and imputation model fixed while comparing 13 bounded shifts of the missing meal measurements. Its outputs are separate from the V1 results above.
